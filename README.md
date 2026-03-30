@@ -29,8 +29,12 @@ mvn clean test allure:serve
        При падении теста в отчет автоматически прикладываются скриншоты браузера.*
       
 Выполненный отчет выглядит так:
-**Windows**
-![Allure отчет win.png](src/test/resources/Allure%20%D0%BE%D1%82%D1%87%D0%B5%D1%82%20win.png)
+
+| Windows | Mac |                                                                             
+| :--- | :--- |
+| ![Allure отчет win.png](src/test/resources/Allure%20%D0%BE%D1%82%D1%87%D0%B5%D1%82%20win.png) | ![Allure отчет mac.png](src/test/resources/Allure%20%D0%BE%D1%82%D1%87%D0%B5%D1%82%20mac.png) |
+
+
 
 ## 📝 🧪 Демонстрационные тесты (ExampleTest)
 ### 📊 Обзор демонстрационных проверок (`ExampleTest.java`)
